@@ -1,0 +1,32 @@
+# Local environments and caches
+.venv/
+.venv*/
+model_cache/
+experimental_cache/
+experimental_envs/
+experimental_models/
+__pycache__/
+*.py[cod]
+
+# Private/local audio and transcripts
+*.wav
+*.flac
+*.mp3
+personal_dataset/
+benchmarks/
+
+# Credentials and machine-local files
+.env
+*.token
+*.key
+hf_token*
+
+# Internal development material not needed by the public application
+snapshots/
+tools/
+
+# Windows/editor noise
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

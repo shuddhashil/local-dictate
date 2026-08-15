@@ -1,0 +1,14 @@
+faster-whisper==1.2.1
+ctranslate2==4.8.1
+numpy==2.4.6
+sounddevice==0.5.5
+keyboard==0.13.5
+pyperclip==1.11.0
+deepmultilingualpunctuation==1.0.1
+transformers==5.15.0
+tokenizers==0.22.2
+huggingface-hub==1.27.0
+torch==2.13.0
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.24.0.43
+nvidia-cuda-runtime-cu12==12.9.79
